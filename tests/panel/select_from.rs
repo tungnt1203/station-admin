@@ -161,10 +161,7 @@ async fn what_needs_choices_at_boot_is_refused() {
     let ctx = database().await;
     let open: Open = Arc::default();
     for (field, wrong) in [
-        (
-            depots(&open).color("north", station::Tone::Info),
-            "`color`",
-        ),
+        (depots(&open).color("north", station::Tone::Info), "`color`"),
         (depots(&open).filterable_many(), "`filterable_many`"),
         (depots(&open).filter_default("north"), "filter_default"),
     ] {

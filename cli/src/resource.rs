@@ -646,8 +646,7 @@ mod tests {
 
     /// An app with these tables, and an admin that `install` would have made.
     fn app(name: &str, tables: &[(&str, &[(&str, &str)])]) -> Project {
-        let root =
-            std::env::temp_dir().join(format!("station-all-{name}-{}", std::process::id()));
+        let root = std::env::temp_dir().join(format!("station-all-{name}-{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&root);
         std::fs::create_dir_all(root.join("src/models/_entities")).unwrap();
         std::fs::create_dir_all(root.join("src/admin")).unwrap();

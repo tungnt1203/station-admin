@@ -263,8 +263,7 @@ mod tests {
 
     #[test]
     fn generator_checks_inputs_and_preserves_existing_files() {
-        let root =
-            std::env::temp_dir().join(format!("station-scaffold-{}", std::process::id()));
+        let root = std::env::temp_dir().join(format!("station-scaffold-{}", std::process::id()));
         fs::create_dir(&root).unwrap();
         let project = Project { root: root.clone() };
         let words = messages("en");

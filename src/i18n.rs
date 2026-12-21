@@ -609,8 +609,8 @@ mod tests {
 
     #[test]
     fn resource_skill_catalogs_cover_the_same_example() {
-        let dir = Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("skills/station-resource/assets/locales");
+        let dir =
+            Path::new(env!("CARGO_MANIFEST_DIR")).join("skills/station-resource/assets/locales");
         let en = Messages::load("en", &dir).unwrap();
         let vi = Messages::load("vi", &dir).unwrap();
         assert!(en.0.keys().eq(vi.0.keys()));
